@@ -14,7 +14,7 @@ import Skills from "@/sections/Skills";
 import Projects from "@/sections/Projects";
 import Experience from "@/sections/Experience";
 import Certifications from "@/sections/Certifications";
-import Contact from "@/sections/Contact";
+import Contact from "@/sections/contact";
 import Footer from "@/sections/Footer";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Switch, Route, Router as WouterRouter } from "wouter";
