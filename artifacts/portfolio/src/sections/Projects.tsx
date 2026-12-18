@@ -1,6 +1,7 @@
 
 import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
+import { FaCss3Alt } from "react-icons/fa";
 import {
   FaGithub,
   FaExternalLinkAlt,
@@ -25,7 +26,6 @@ import {
   SiVite,
   SiTailwindcss,
   SiSupabase,
-  SiCss3,
 } from "react-icons/si";
 
 // Technology icon mapping
@@ -42,7 +42,7 @@ const stackIcon: Record<string, JSX.Element> = {
   Vite: <SiVite />,
   "Tailwind CSS": <SiTailwindcss />,
   Supabase: <SiSupabase />,
-  CSS: <SiCss3 />,
+  CSS: <FaCss3Alt />,
 };
 
 interface Project {
